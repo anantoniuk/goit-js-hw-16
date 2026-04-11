@@ -2,6 +2,7 @@
 // Напиши клас Car із зазначеними властивостями і методами.
 
 class Car {
+  #price;
   /*
    * Додай статичний метод `getSpecs(car)`,
    * який приймає об'єкт-машину як параметр і виводить
@@ -23,7 +24,7 @@ class Car {
    */
   constructor({ price, maxSpeed }) {
     this.speed = 0;
-    this._price = price;
+    this.price = price;
     this.maxSpeed = maxSpeed;
     this.isOn = false;
     this.distance = 0;
@@ -34,10 +35,10 @@ class Car {
    * який буде працювати з властивістю ціни автомобіля.
    */
   get price() {
-    return this._price;
+    return this.#price;
   }
   set price(newPrice) {
-    this._price = newPrice;
+    this.#price = newPrice;
   }
   /*
    * Додай код для того, щоб завести автомобіль
